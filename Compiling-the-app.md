@@ -24,7 +24,7 @@ venv\Scripts\python run.py compile
 ```
 
 ### Unix - Linux/macOS
-```powershell
+```bash
 git clone https://github.com/daveberrys/thiscordrpc.git
 cd thiscordrpc/src/frontend
 pnpm install
